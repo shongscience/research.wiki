@@ -1,6 +1,6 @@
-## Register your ssh-key 
+#### Register your ssh-key 
 
-## git clone, git push
+#### git clone, git push
 
-## add your new directory
+#### add your new directory
 
