@@ -4,5 +4,5 @@
 
 #### git branch, git remote -v 
 
-#### add your new directory
+#### git add <directory>
 
