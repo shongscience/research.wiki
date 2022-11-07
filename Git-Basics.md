@@ -4,5 +4,5 @@
 
 #### git branch, git remote -v 
 
-#### git add <directory>
+#### git add *directory*
 
